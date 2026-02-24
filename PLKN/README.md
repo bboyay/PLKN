@@ -1,6 +1,2 @@
-# Split-KalmanNet
-## Split-KalmanNet: A Robust Model-Based Deep Learning Approach for State Estimation
+## Pseudo-Linear KalmanNet: Deep Neural Network-Enhanced Pseudo-Linear Kalman Filter for 3D Angle-Only Target Tracking
 
-Simulation parameters are in 'config.ini' file.
-
-https://arxiv.org/abs/2210.09636
